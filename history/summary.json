@@ -36,7 +36,7 @@
     "url": "https://backend.i-guide.io/api/connected-graph",
     "icon": "https://icons.duckduckgo.com/ip3/backend.i-guide.io.ico",
     "slug": "i-guide-platform-neo4-j-example-api-connected-graph",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -80,9 +80,9 @@
     "url": "https://backend.i-guide.io/api-docs/",
     "icon": "https://icons.duckduckgo.com/ip3/backend.i-guide.io.ico",
     "slug": "i-guide-backend-ssl",
-    "status": "up",
+    "status": "down",
     "uptime": "99.64%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.67%",
     "uptimeYear": "99.64%",
@@ -99,7 +99,8 @@
       "2026-09-27": 7,
       "2026-10-14": 25,
       "2026-11-09": 97,
-      "2026-11-18": 46
+      "2026-11-18": 46,
+      "2026-12-07": 0
     }
   }
 ]
